@@ -1,5 +1,6 @@
 ### 1.4.2 (Next)
 
+* [#27](https://github.com/mongoid/mongoid-collection-snapshot/pull/27): Update danger-pr-comment to 0.4.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 1.4.1 (2026/11/24)
@@ -44,7 +45,7 @@
 
 ### 1.1.0
 
-* [#11](https://github.com/aaw/mongoid_collection_snapshot/pull/10): Added support for accessing snapshot collection documents via Mongoid::CollectionSnapshot#documents - [@dblock](https://github.com/dblock).
+* [#11](https://github.com/aaw/mongoid_collection_snapshot/pull/11): Added support for accessing snapshot collection documents via Mongoid::CollectionSnapshot#documents - [@dblock](https://github.com/dblock).
 * [#11](https://github.com/aaw/mongoid_collection_snapshot/pull/11): Upgraded RSpec - [@dblock](https://github.com/dblock).
 
 ### 1.0.1
