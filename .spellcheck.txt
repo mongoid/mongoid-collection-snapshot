@@ -9,6 +9,7 @@ CollectionSnapshot
 commit's
 config
 dblock
+Dependabot
 forEach
 Gagosian
 Gemfile
@@ -38,6 +39,7 @@ RSpec
 RuboCop
 rubocop
 RubyGems
+SHAs
 SimpleCov
 snapshorty
 subcollection
